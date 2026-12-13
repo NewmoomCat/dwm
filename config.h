@@ -38,7 +38,7 @@ static const char *const autostart[] = {
   	"/usr/lib/xdg-desktop-portal-gtk", NULL,
   	"/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1", NULL,
   	"picom", "-b", "--config", "/home/neko/.config/picom/picom.conf", NULL,
-  	"feh", "--bg-fill", "/home/neko/Pictures/Wallpapers/shinkalion-1.jpg", NULL,
+  	"feh", "--bg-fill", "/home/neko/Pictures/Wallpapers/reisa2.jpg", NULL,
   	"fcitx5", "-d", NULL,
   	"dunst", NULL,
   	NULL /* terminate */
